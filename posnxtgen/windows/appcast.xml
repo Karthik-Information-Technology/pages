@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>POSNXTGEN for Windows</title>
+    <link>https://karthik-information-technology.github.io/pages/posnxtgen/windows/appcast.xml</link>
+    <description>POSNXTGEN updates (windows)</description>
+    <language>en</language>
+  </channel>
+</rss>
