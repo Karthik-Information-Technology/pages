@@ -6,6 +6,20 @@
     <description>POSNXTGEN updates (windows)</description>
     <language>en</language>
     <item>
+      <title>Version 3.3.0</title>
+      <sparkle:releaseNotesLink>https://github.com/Karthik-Information-Technology/pages/releases/tag/posnxtgen-client-v3.3.0</sparkle:releaseNotesLink>
+      <description>## POSNXTGEN 3.3.0
+
+- **Returns**: press **F7** in POS for Sales Return (credit note) or in Purchase for Purchase Return (debit note). Look up the original invoice, pick lines (capped at what's left to return), add a reason. Credit notes print 80mm thermal (B2C) or A4 (B2B); debit notes print A4.
+- **Purchase GST per line**: GST % and tax amount per row (5% / 18% slabs, CGST+SGST or IGST by supplier state); header default tax removed.
+- **Profit report** and **Batch price update** (revise selling rate of existing stock, keep purchase cost, reprint labels) — visible to roles with access.
+- **Print**: "Include GST summary?" prompt with *Remember my decision* (change anytime in Settings), print sound.
+- **Stock caps**: the + button disables at available stock in the variant picker and cart.
+- Searchable dropdowns for long lists.</description>
+      <pubDate>Thu, 31 Dec 2026 17:45:06 GMT</pubDate>
+      <enclosure url="https://github.com/Karthik-Information-Technology/pages/releases/download/posnxtgen-client-v3.3.0/POSNXTGEN-Client-win-x64-3.3.0.zip" sparkle:version="3.3.0" sparkle:shortVersionString="3.3.0" length="47140775" sparkle:os="windows" type="application/zip" sparkle:edSignature="iUxLfi4smQJ0oiaHtXzDV1Q1zOKdUpEt4NEvbOPCA8tl60so+NTh7Y+Dx1I586ssvt9GurIzMQK5eRw8lEFFDA==" />
+    </item>
+    <item>
       <title>Version 3.2.0</title>
       <sparkle:releaseNotesLink>https://github.com/Karthik-Information-Technology/pages/releases/tag/posnxtgen-client-v3.2.0</sparkle:releaseNotesLink>
       <description>## POSNXTGEN 3.2.0

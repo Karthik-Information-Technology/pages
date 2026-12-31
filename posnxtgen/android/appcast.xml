@@ -6,6 +6,20 @@
     <description>POSNXTGEN updates (android)</description>
     <language>en</language>
     <item>
+      <title>Version 3.3.0</title>
+      <sparkle:releaseNotesLink>https://github.com/Karthik-Information-Technology/pages/releases/tag/posnxtgen-client-v3.3.0</sparkle:releaseNotesLink>
+      <description>## POSNXTGEN 3.3.0
+
+- **Returns**: press **F7** in POS for Sales Return (credit note) or in Purchase for Purchase Return (debit note). Look up the original invoice, pick lines (capped at what's left to return), add a reason. Credit notes print 80mm thermal (B2C) or A4 (B2B); debit notes print A4.
+- **Purchase GST per line**: GST % and tax amount per row (5% / 18% slabs, CGST+SGST or IGST by supplier state); header default tax removed.
+- **Profit report** and **Batch price update** (revise selling rate of existing stock, keep purchase cost, reprint labels) — visible to roles with access.
+- **Print**: "Include GST summary?" prompt with *Remember my decision* (change anytime in Settings), print sound.
+- **Stock caps**: the + button disables at available stock in the variant picker and cart.
+- Searchable dropdowns for long lists.</description>
+      <pubDate>Thu, 31 Dec 2026 17:45:06 GMT</pubDate>
+      <enclosure url="https://github.com/Karthik-Information-Technology/pages/releases/download/posnxtgen-client-v3.3.0/POSNXTGEN-Salesman-3.3.0.apk" sparkle:version="3.3.0" sparkle:shortVersionString="3.3.0" length="42386942" sparkle:os="android" type="application/vnd.android.package-archive" sparkle:edSignature="se4vSkctTj5+ETqqcnOMXqq8N4/z910k8n9fYUfzsyWlCME3bvfSSOixThkc8Te/ejUYmJ/w/IYYyyDdmANtCQ==" />
+    </item>
+    <item>
       <title>Version 3.2.0</title>
       <sparkle:releaseNotesLink>https://github.com/Karthik-Information-Technology/pages/releases/tag/posnxtgen-client-v3.2.0</sparkle:releaseNotesLink>
       <description>## POSNXTGEN 3.2.0
